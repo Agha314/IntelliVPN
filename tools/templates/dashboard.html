@@ -1,0 +1,61 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IntelliVPN</title>
+  <link rel="stylesheet" href="static/dashboard.css">
+</head>
+<body>
+  <header>
+    <h1>IntelliVPN</h1>
+    <span id="captureStatus" class="status stopped">STOPPED</span>
+  </header>
+  <div id="banner" hidden>VPN SUSPECTED</div>
+  <main>
+    <section class="panel controls">
+      <div class="control-row">
+        <select id="interfaceSelect" aria-label="Capture interface"></select>
+        <button id="captureStart">Start capture</button>
+        <button id="captureStop" disabled>Stop capture</button>
+        <button id="resetData">Reset data</button>
+      </div>
+      <div class="control-row mobile-row">
+        <strong>Mobile</strong>
+        <button id="mobileSetup">Setup mobile0</button>
+        <button id="injectStart" disabled>Start injector</button>
+        <button id="injectStop" disabled>Stop injector</button>
+        <button id="mobileCheck">Check packets</button>
+      </div>
+      <div id="mobileStatus" class="muted">mobile0: missing | pipe: missing | injector: stopped</div>
+      <div class="hint">Order: Setup &gt; Start capture (mobile0) &gt; Start injector &gt; run the Windows command.</div>
+      <div id="actionMessage" role="status" aria-live="polite"></div>
+      <pre id="packetOutput" hidden></pre>
+    </section>
+    <section class="cards">
+      <div><span>Total flows</span><strong id="total">0</strong></div>
+      <div><span>Flagged VPN</span><strong id="flagged">0</strong></div>
+      <div><span>Flagged last 60 s</span><strong id="last60">0%</strong></div>
+      <div><span>Overall flagged</span><strong id="overall">0%</strong></div>
+      <div><span>Flows/minute</span><strong id="fpm">0</strong></div>
+    </section>
+    <section class="panel">
+      <h2>Last 10 minutes</h2>
+      <canvas id="timeline" width="900" height="220"></canvas>
+    </section>
+    <section class="panel">
+      <h2>Latest flows</h2>
+      <table>
+        <thead><tr><th>Time</th><th>Source -&gt; destination</th><th>Proto</th><th>Probability</th><th>Label</th></tr></thead>
+        <tbody id="flowRows"></tbody>
+      </table>
+    </section>
+    <section class="panel">
+      <h2>Top flagged remote IPs (5 min)</h2>
+      <table><thead><tr><th>Remote IP</th><th>Flagged flows</th></tr></thead><tbody id="topRows"></tbody></table>
+    </section>
+  </main>
+  <script src="static/dashboard.js"></script>
+  <script>Dashboard.start({{ refresh }});</script>
+</body>
+</html>

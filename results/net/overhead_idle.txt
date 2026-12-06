@@ -1,0 +1,10 @@
+Average:      UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+Average:     1000     12721    0.71    1.01    0.00    0.23    1.73     -  python3
+Average:     1000     12742    0.00    0.00    0.00    0.00    0.00     -  sudo
+Average:     1000     12743    0.00    0.00    0.00    0.00    0.00     -  sudo
+Average:        0     12744    8.37   28.88    0.00    0.00   37.25     -  python
+Average:      UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+Average:     1000     12721      0.53      0.00  975439  184812   6.23  python3
+Average:     1000     12742      0.00      0.00   19752    7376   0.25  sudo
+Average:     1000     12743      0.00      0.00   19752    2564   0.09  sudo
+Average:        0     12744     32.37      0.00  503497  198117   6.68  python

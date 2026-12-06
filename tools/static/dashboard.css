@@ -1,0 +1,35 @@
+:root { color-scheme: light; }
+* { border-radius: 0 !important; box-shadow: none !important; }
+body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background: #f4f6f8; color: #17202a; }
+header { display: flex; align-items: center; justify-content: space-between; padding: 12px 16px; background: #fff; border-bottom: 1px solid #dfe3e6; }
+h1 { margin: 0; font-size: 22px; }
+.status { border: 1px solid; padding: 4px 8px; font-size: 12px; font-weight: 700; }
+.status.running { color: #176b36; background: #e7f5eb; border-color: #9ac9a7; }
+.status.stopped { color: #525c66; background: #edf0f2; border-color: #cbd1d6; }
+#banner { background: #b20d30; color: #fff; text-align: center; font-weight: 700; padding: 10px; }
+main { max-width: 1100px; margin: 12px auto; padding: 0 12px; }
+.panel, .cards > div { background: #fff; border: 1px solid #dfe3e6; }
+.panel { margin-top: 10px; padding: 10px; }
+.controls { margin-top: 0; }
+.control-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.mobile-row { margin-top: 10px; }
+button, select { min-height: 34px; padding: 6px 10px; border: 1px solid #aeb7bf; background: #fff; color: #17202a; font: inherit; }
+button { cursor: pointer; }
+button:disabled, select:disabled { cursor: not-allowed; color: #727b83; background: #edf0f2; }
+.muted, .hint { margin-top: 8px; color: #68727c; font-size: 12px; }
+#actionMessage { min-height: 18px; margin-top: 8px; overflow: hidden; font-size: 13px; white-space: nowrap; text-overflow: ellipsis; }
+#packetOutput { max-height: 10.5em; overflow: auto; margin: 8px 0 0; padding: 8px; border: 1px solid #dfe3e6; background: #f8f9fa; font: 12px/1.4 ui-monospace, monospace; white-space: pre-wrap; }
+.cards { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; margin-top: 10px; }
+.cards > div { padding: 10px; }
+.cards span, .cards strong { display: block; }
+.cards strong { margin-top: 5px; font-size: 22px; }
+h2 { margin: 0 0 8px; font-size: 16px; }
+canvas { width: 100%; height: 220px; }
+table { width: 100%; border: 1px solid #dfe3e6; border-collapse: collapse; font-size: 13px; }
+th, td { padding: 7px; border: 1px solid #edf0f2; text-align: left; }
+.flagged { background: #ffe9ed; }
+@media (max-width: 700px) {
+  .cards { grid-template-columns: repeat(2, 1fr); }
+  .control-row > * { flex: 1 1 auto; }
+  .mobile-row strong { flex-basis: 100%; }
+}

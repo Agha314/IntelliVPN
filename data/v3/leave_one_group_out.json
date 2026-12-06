@@ -1,0 +1,56 @@
+{
+  "seed": 42,
+  "rule": "Each fold holds out the listed session IDs; train and validation use the remaining IDs.",
+  "folds": {
+    "laptop": [
+      "s1_laptop_novpn_01",
+      "s1_laptop_novpn_02",
+      "s1_laptop_novpn_03",
+      "s2_laptop_openvpn_01",
+      "s2_laptop_openvpn_02",
+      "s2_laptop_openvpn_03",
+      "s2_laptop_openvpn_04",
+      "s2_laptop_openvpn_05",
+      "s2_laptop_wireguard_01",
+      "s2_laptop_wireguard_02",
+      "s5_laptop_wireguard_port4443_01",
+      "s5_laptop_wireguard_port4443_02",
+      "s5_laptop_wireguard_port4443_03"
+    ],
+    "mobile": [
+      "s3_mobile_novpn_01",
+      "s3_mobile_novpn_02",
+      "s3_mobile_novpn_03",
+      "s4_mobile_openvpn_01",
+      "s4_mobile_openvpn_02",
+      "s4_mobile_openvpn_03",
+      "s4_mobile_openvpn_04",
+      "s4_mobile_wireguard_01",
+      "s4_mobile_wireguard_02",
+      "s4_mobile_wireguard_03",
+      "s4_mobile_wireguard_04"
+    ],
+    "openvpn": [
+      "s2_laptop_openvpn_01",
+      "s2_laptop_openvpn_02",
+      "s2_laptop_openvpn_03",
+      "s2_laptop_openvpn_04",
+      "s2_laptop_openvpn_05",
+      "s4_mobile_openvpn_01",
+      "s4_mobile_openvpn_02",
+      "s4_mobile_openvpn_03",
+      "s4_mobile_openvpn_04"
+    ],
+    "wireguard": [
+      "s2_laptop_wireguard_01",
+      "s2_laptop_wireguard_02",
+      "s4_mobile_wireguard_01",
+      "s4_mobile_wireguard_02",
+      "s4_mobile_wireguard_03",
+      "s4_mobile_wireguard_04",
+      "s5_laptop_wireguard_port4443_01",
+      "s5_laptop_wireguard_port4443_02",
+      "s5_laptop_wireguard_port4443_03"
+    ]
+  }
+}

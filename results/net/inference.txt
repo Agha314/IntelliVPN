@@ -1,0 +1,5 @@
+Batch 1 per-flow latency (200 flows): median=355.205 ms, p95=534.175 ms
+Batch 1 per-flow latency, n_jobs=1 (200 flows): median=81.488 ms, p95=147.565 ms
+Batch 1000 throughput: 2013.45 flows/s
+Detection lookup:
+First VPN detection delay: 3.319 seconds

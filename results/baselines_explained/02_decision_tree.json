@@ -1,0 +1,23 @@
+{
+  "accuracy": 0.98456943753111,
+  "precision": 0.9267515923566879,
+  "recall": 0.9732441471571907,
+  "f1": 0.9494290375203915,
+  "fpr": 0.013450292397660818,
+  "confusion_matrix": [
+    [
+      1687,
+      23
+    ],
+    [
+      8,
+      291
+    ]
+  ],
+  "changed_port_test_recall": 0.9631901840490797,
+  "hyperparameters": {
+    "max_depth": null,
+    "min_samples_leaf": 1,
+    "random_state": 42
+  }
+}

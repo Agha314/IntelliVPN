@@ -1,0 +1,10 @@
+venv/
+data/raw/
+*.pcap
+__pycache__/
+*.ovpn
+live/
+/data/*.csv
+data/v2/
+data/v3_old/
+report_pack/

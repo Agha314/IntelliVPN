@@ -1,0 +1,14 @@
+model_dir: models
+threshold: 0.5
+interface: enp0s3
+flows_csv: live/flows.csv
+db_path: live/detections.db
+banner_count: 3
+banner_window: 60
+refresh_seconds: 2
+stopped_after: 10
+clump_timeout: 1
+active_timeout: 5
+expired_update: 240
+bulk_bound: 4
+packets_per_gc: 10
