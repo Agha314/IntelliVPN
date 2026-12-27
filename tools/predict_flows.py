@@ -99,7 +99,7 @@ def main():
         output.to_csv(args.output, index=False)
 
     count = len(output)
-    flagged = int(predicted.sum())
+    flagged = int(output["predicted_label"].sum())
     percent = 100.0 * flagged / count if count else 0.0
     print(f"{count} flows, {percent:.2f}% flagged VPN")
 
