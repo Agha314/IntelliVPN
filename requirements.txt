@@ -24,6 +24,5 @@ seaborn==0.13.2
 six==1.17.0
 threadpoolctl==3.7.0
 Werkzeug==3.1.9
-
 cicflowmeter==0.4.2
 scapy==2.8.0
